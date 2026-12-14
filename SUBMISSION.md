@@ -1,7 +1,7 @@
 # StayDocs — Assignment Submission Manifest
 
 - **Live Product URL:** https://staydocs-ops.onrender.com
-- **Walkthrough Video URL (3–5 min):** <PASTE_UNLISTED_YOUTUBE_OR_LOOM_URL_HERE>
+- **Walkthrough Video URL (3–5 min):** https://youtu.be/reAI-vXeYt0
 - **Google Drive Submission Folder:** <PASTE_PUBLIC_GOOGLE_DRIVE_FOLDER_URL_HERE>
 - **GitHub Repository:** https://github.com/abubakrb17/staydocs-ops
 
