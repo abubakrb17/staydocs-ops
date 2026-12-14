@@ -2,7 +2,7 @@
 
 - **Live Product URL:** https://staydocs-ops.onrender.com
 - **Walkthrough Video URL (3–5 min):** https://youtu.be/reAI-vXeYt0
-- **Google Drive Submission Folder:** <PASTE_PUBLIC_GOOGLE_DRIVE_FOLDER_URL_HERE>
+- **Google Drive Submission Folder:** https://drive.google.com/drive/folders/1_Hgkn461KibLAanGIQI5nQM4N8eh1Cf_?usp=sharing
 - **GitHub Repository:** https://github.com/abubakrb17/staydocs-ops
 
 ## Included Deliverables in Google Drive Folder
